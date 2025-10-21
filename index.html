@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Infrastructure Optimization &amp; Security Improvement Plan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fixed Navigation Header -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="nav-icon">🔧</span>
+                <span>IT Optimization Plan</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#section-1" class="nav-link">Internet</a></li>
+                <li><a href="#section-2" class="nav-link">WiFi</a></li>
+                <li><a href="#section-3" class="nav-link">Security</a></li>
+                <li><a href="#section-4" class="nav-link">Summary</a></li>
+                <li><a href="#section-5" class="nav-link">VPN</a></li>
+                <li><a href="#section-6" class="nav-link">Data Storage</a></li>
+                <li><a href="#section-7" class="nav-link">Benefits</a></li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Background Particles -->
+    <div class="particles-container" id="particles-container"></div>
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-glass-card">
+                <h1 class="hero-title gradient-text">IT Infrastructure Optimization &amp; Security Improvement Plan</h1>
+                <p class="hero-subtitle">Prepared by: <span class="author-name">Satyam Tripathi</span></p>
+                <button class="cta-button glass-button" onclick="scrollToSection('section-1')">
+                    <span class="button-text">Explore Plan</span>
+                    <span class="button-arrow">→</span>
+                </button>
+                <div class="scroll-indicator">
+                    <span class="scroll-text">Scroll to explore</span>
+                    <div class="scroll-arrow">↓</div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                    <div class="shape shape-4"></div>
+                </div>
+                <div class="tech-grid">
+                    <div class="tech-icon floating">⚡</div>
+                    <div class="tech-icon floating">🛡️</div>
+                    <div class="tech-icon floating">🌐</div>
+                    <div class="tech-icon floating">🔮</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Optimize Internet Connectivity -->
+    <section id="section-1" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">01</div>
+                <h2 class="section-title">
+                    <span class="section-icon">📡</span>
+                    Optimize Internet Connectivity
+                </h2>
+            </div>
+            
+            <div class="content-grid">
+                <div class="info-box current-situation">
+                    <h3>📊 Current Situation</h3>
+                    <ul>
+                        <li>Currently using 5 Internet lines (1 Fiber 1:1 + 4 Broadband lines)</li>
+                        <li>Redundant setup causes unnecessary cost and complexity</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-box">
+                    <h3>💡 Proposed Solution</h3>
+                    <h4>Recommendation: Consolidate to 2 connections</h4>
+                    <ul>
+                        <li>Primary: 1:1 Fiber (Dedicated)</li>
+                        <li>Backup: 1 Broadband line (Failover)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="result-box">
+                <h3>✅ Result</h3>
+                <p>Reduced cost, simplified management, better reliability</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Improve Wi-Fi Network Structure -->
+    <section id="section-2" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">02</div>
+                <h2 class="section-title">
+                    <span class="section-icon">📶</span>
+                    Improve Wi-Fi Network Structure
+                </h2>
+            </div>
+            
+            <div class="content-grid">
+                <div class="problem-box">
+                    <h3>⚠️ Current Setup</h3>
+                    <ul>
+                        <li>Multiple routers (single &amp; dual band)</li>
+                        <li>Each router works as a separate network</li>
+                        <li>Difficult to manage IPs and verify connections</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-box">
+                    <h3>🎯 Recommendation</h3>
+                    <ul>
+                        <li>Upgrade to Professional Access Points (AP)</li>
+                        <li>Centralized management controller</li>
+                        <li>Unified SSID across all APs</li>
+                        <li>Better coverage and roaming capability</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="result-box">
+                <h3>✅ Benefits</h3>
+                <p>Centralized monitoring, better bandwidth control, seamless coverage</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Strengthen Network Security -->
+    <section id="section-3" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">03</div>
+                <h2 class="section-title">
+                    <span class="section-icon">🛡️</span>
+                    Strengthen Network Security
+                </h2>
+            </div>
+            
+            <div class="recommendation-box prominent">
+                <h3>🎯 Deploy Enterprise-grade Firewall/UTM</h3>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <h4>Intrusion Prevention</h4>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h4>Web Filtering</h4>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h4>VPN</h4>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h4>Application Control</h4>
+                </div>
+            </div>
+            
+            <div class="brands-section">
+                <h3 class="gradient-text">🏆 Enterprise Firewall Solutions</h3>
+                <div class="brands-grid">
+                    <a href="https://www.fortinet.com/products/next-generation-firewall" target="_blank" class="brand-card glass-card">
+                        <div class="brand-icon">🔥</div>
+                        <h4>Fortigate</h4>
+                        <p>Next-Gen Firewall</p>
+                        <div class="brand-glow"></div>
+                    </a>
+                    <a href="https://www.sophos.com/en-us" target="_blank" class="brand-card glass-card">
+                        <div class="brand-icon">🛡️</div>
+                        <h4>Sophos</h4>
+                        <p>Cybersecurity Solutions</p>
+                        <div class="brand-glow"></div>
+                    </a>
+                    <a href="https://www.sonicwall.com/products/remote-access/vpn-clients" target="_blank" class="brand-card glass-card">
+                        <div class="brand-icon">🌊</div>
+                        <h4>SonicWall</h4>
+                        <p>VPN & Security</p>
+                        <div class="brand-glow"></div>
+                    </a>
+                    <a href="https://www.cisco.com/site/us/en/products/security/firewalls/index.html" target="_blank" class="brand-card glass-card">
+                        <div class="brand-icon">⚡</div>
+                        <h4>Cisco</h4>
+                        <p>Enterprise Security</p>
+                        <div class="brand-glow"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Summary & Expected Benefits -->
+    <section id="section-4" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">04</div>
+                <h2 class="section-title">
+                    <span class="section-icon">📋</span>
+                    Summary &amp; Expected Benefits
+                </h2>
+            </div>
+            
+            <div class="checklist">
+                <div class="checklist-item">
+                    <span class="checkmark">✓</span>
+                    <span>Simplified internet structure – fewer connections to manage</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="checkmark">✓</span>
+                    <span>Centralized network control with Access Points</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="checkmark">✓</span>
+                    <span>Enhanced security with Firewall integration</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="checkmark">✓</span>
+                    <span>Reduced downtime and improved network visibility</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="checkmark">✓</span>
+                    <span>Cost-efficient and scalable setup for future growth</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <section class="section-divider">
+        <div class="divider-content">
+            <div class="divider-particles"></div>
+            <h2 class="divider-title gradient-text">Data Security &amp; System Optimization Plan</h2>
+            <div class="divider-lines">
+                <div class="line line-1"></div>
+                <div class="line line-2"></div>
+                <div class="line line-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: VPN System for Secure Website & Remote Access -->
+    <section id="section-5" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">01</div>
+                <h2 class="section-title">
+                    <span class="section-icon">🔐</span>
+                    VPN System for Secure Website &amp; Remote Access
+                </h2>
+            </div>
+            
+            <div class="content-grid">
+                <div class="problem-box">
+                    <h3>⚠️ Current Issue</h3>
+                    <ul>
+                        <li>We use a whitelisted Tata IP for accessing specific websites</li>
+                        <li>Users cannot access those websites without the Tata line</li>
+                        <li>Remote access (from home or outside) is not possible</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-box">
+                    <h3>🎯 Recommendation</h3>
+                    <ul>
+                        <li>Implement a Virtual Private Network (VPN) system</li>
+                        <li>Authorized users can securely connect to the company network from anywhere</li>
+                        <li>VPN will allow website access without depending on a specific IP</li>
+                        <li>Ensures secure encrypted communication between users and the server</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Centralized Data Storage & AD Server Implementation -->
+    <section id="section-6" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">02</div>
+                <h2 class="section-title">
+                    <span class="section-icon">💾</span>
+                    Centralized Data Storage &amp; AD Server Implementation
+                </h2>
+            </div>
+            
+            <div class="content-grid">
+                <div class="problem-box small">
+                    <h3>⚠️ Current Challenge</h3>
+                    <ul>
+                        <li>Data scattered across individual machines</li>
+                        <li>Risk of data loss and unauthorized access</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-box">
+                    <h3>🎯 Recommendation</h3>
+                    <ul>
+                        <li>Set up an Active Directory (AD) Server for all users</li>
+                        <li>Users will access data using virtual user profiles</li>
+                        <li>Data will remain secured on the server, inaccessible for deletion or theft</li>
+                        <li>Admin can manage user access, roles, and security policies efficiently</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Benefits & Expected Outcomes -->
+    <section id="section-7" class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">03</div>
+                <h2 class="section-title">
+                    <span class="section-icon">🎯</span>
+                    Benefits &amp; Expected Outcomes
+                </h2>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💾</div>
+                    <h3>Centralized and secured data storage system</h3>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">👥</div>
+                    <h3>Controlled user management with AD Server</h3>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔒</div>
+                    <h3>Prevention of data loss and unauthorized access</h3>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌐</div>
+                    <h3>Secure remote access through VPN</h3>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📋</div>
+                    <h3>Improved IT governance and compliance</h3>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Enhanced overall system performance and reliability</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer/Contact Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h2>For more information, contact:</h2>
+                <div class="contact-info">
+                    <h3>Satyam Tripathi</h3>
+                    <p>IT Infrastructure Consultant</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
